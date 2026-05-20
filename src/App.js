@@ -12,10 +12,7 @@ import './App.css';
 /* eslint-disable no-unused-vars */
 
 // Auto-detect API URL based on environment
-const API = process.env.REACT_APP_API_URL ||
-    (window.location.hostname === 'localhost'
-        ? 'http://localhost:5000/api'
-        : 'https://swiftrides-backend.onrender.com/api');
+const API = process.env.REACT_APP_API_URL || 'http://localhost:5000/api';
 const AuthContext = createContext();
 
 function App() {
